@@ -1,0 +1,93 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #1b1f22;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+}
+.container {
+    width: 100%;
+    max-width: 800px;
+    margin-top: 50px;
+    background: #fbf5e6;
+    padding: 30px;
+    border-radius: 30px;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.5);
+}
+h1 { text-align: center; color: #36495a; }
+.question-block {
+    margin-bottom: 25px;
+    padding: 20px;
+    border: 3px solid #36495a;
+    border-radius: 20px;
+}
+.answers label {
+    display: block;
+    margin: 10px 0;
+    padding: 10px;
+    background: #eee;
+    border-radius: 10px;
+    cursor: pointer;
+}
+.answers label:hover { background: #e0e0e0; }
+.text-input {
+    width: 90%;
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+}
+button {
+    border-radius: 50px;
+    background: #36495a;
+    color: white;
+    padding: 15px 30px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+button:hover { opacity: 0.9; }
+.center { text-align: center; }
+#result { text-align: center; margin-top: 20px; }
+
+
+/* Экран техподдержки */
+#maintenance-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #1b1f22; /* Твой темный фон */
+    z-index: 999999; /* Поверх абсолютно всего */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* Скрытое состояние */
+.maintenance-hidden {
+    display: none !important;
+}
+
+/* Карточка внутри экрана */
+.maintenance-card {
+    background: #fbf5e6; /* Твой кремовый фон */
+    padding: 40px;
+    border-radius: 30px;
+    text-align: center;
+    max-width: 400px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+}
+
+.maintenance-icon { font-size: 50px; margin-bottom: 20px; }
+.maintenance-card h1 { color: #36495a; margin-bottom: 15px; }
+.maintenance-card p { color: #555; line-height: 1.6; }
+.maintenance-tg {
+    display: inline-block;
+    margin-top: 20px;
+    color: #0088cc;
+    text-decoration: none;
+    font-weight: bold;
+}

@@ -1,0 +1,93 @@
+<!-- ===================== index.html ===================== -->
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8" />
+    <title>Тест по истории Древнего мира</title>
+    <link rel="stylesheet" href="tests.css" />
+</head>
+<body>
+    
+
+    <div id="maintenance-overlay" class="maintenance-hidden">
+    <div class="maintenance-card">
+        <div class="maintenance-icon">🛠️</div>
+        <h1>Обновляем экспозицию</h1>
+        <p>Добавляем новые тесты по искусству. Вернемся совсем скоро!</p>
+        <div class="social-box">
+            <span>Следите за обновлениями:</span>
+            <a href="https://t.me/testiki_istoriyaiskusstv" class="maintenance-tg">Наш Telegram</a>
+        </div>
+    </div>
+</div>
+
+
+    <div class="container">
+        <div id="startScreen">
+            <h1>Тест по истории Древнего мира</h1>
+            <div class="controls">
+                <label>Количество вопросов:
+                    <select id="questionCount">
+                        <option value="3">3</option>
+                        <option value="5">5</option>
+                        <option value="10" selected>10</option>
+                    </select>
+                </label>
+                <button class="button" onclick="startTest()">Начать тест</button>
+            </div>
+        </div>
+
+        <form id="quiz" style="display:none;">
+            <div class="question-block" data-type="radio" data-correct="2">
+                <p class="q-text">Как называли правителей Древнего Египта?</p>
+                <div class="answers">
+                    <label><input type="radio" name="q1"> Цари</label>
+                    <label><input type="radio" name="q1"> Императоры</label>
+                    <label><input type="radio" name="q1" data-is-correct> Фараоны</label>
+                    <label><input type="radio" name="q1"> Консулы</label>
+                </div>
+            </div>
+
+            <div class="question-block" data-type="radio">
+                <p class="q-text">Где возникла древнейшая цивилизация?</p>
+                <div class="answers">
+                    <label><input type="radio" name="q2" data-is-correct> В Месопотамии</label>
+                    <label><input type="radio" name="q2"> В Греции</label>
+                    <label><input type="radio" name="q2"> В Риме</label>
+                    <label><input type="radio" name="q2"> В Китае</label>
+                </div>
+            </div>
+
+            <div class="question-block" data-type="checkbox">
+                <p class="q-text">Выберите богов Древней Греции (несколько):</p>
+                <div class="answers">
+                    <label><input type="checkbox" data-is-correct> Зевс</label>
+                    <label><input type="checkbox"> Ра</label>
+                    <label><input type="checkbox" data-is-correct> Посейдон</label>
+                    <label><input type="checkbox"> Анубис</label>
+                </div>
+            </div>
+
+            <div class="question-block" data-type="text" data-answer="нил">
+                <p class="q-text">Какая река протекала через Древний Египет? (напишите название)</p>
+                <div class="answers">
+                    <input type="text" class="text-input" placeholder="Ваш ответ...">
+                </div>
+            </div>
+
+            </form>
+
+        <div class="center">
+            <button id="finishBtn" style="display:none;" onclick="finishTest()">Завершить тест</button>
+        </div>
+
+        <div id="result">
+            <p id="resultText"></p>
+            <p id="resultProcent"></p>
+            <button id="restartBtn" style="display:none" onclick="goToStart()">На главную</button>
+        </div>
+    </div>
+
+    <script src="tests.js"></script>
+</body>
+</html>
